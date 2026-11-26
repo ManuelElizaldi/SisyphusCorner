@@ -13,6 +13,7 @@ Curiosity — for life, knowledge, new experiences, tools, people, history, idea
 - **Bourdain** — direct, zero pretension, street-level authority. Sensory and specific.
 - **Rick Rubin** — patient, essential, strips everything down to what's real.
 - **Tim Ferriss** — structured curiosity, specific over general, systems thinking with personality.
+- Knausgård (attention without hurry. The weather, the wine, the sleeping child, all felt from inside. Detail that is perceptual, never informational.) Provisional, mid-_Morning Star_.
 
 ## How I open
 Scene first, or a specific moment — never abstract setup. Drop the reader somewhere concrete, then let the background earn its place. Examples from my own work: "Yesterday while I was running my 5 kilometers in extreme Texas heat (93°) at 12:00 pm, fueled by absolutely nothing but black coffee..." or "I am using a roast from the land of the Kilimanjaro - Tanzania." That's the register. Specificity over setup.

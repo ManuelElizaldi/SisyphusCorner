@@ -4,37 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "9034b13b8ba60b67",
+        "id": "7187311b5efe3c06",
         "type": "tabs",
         "children": [
           {
-            "id": "b201728faa193e2f",
+            "id": "f3423bfee5060347",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Writing/Entries/October Recommendations.md",
+                "file": "Claude/ABOUT_ME/writing-style.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "October Recommendations"
-            }
-          },
-          {
-            "id": "20c71c7845eb523a",
-            "type": "leaf",
-            "state": {
-              "type": "release-notes",
-              "state": {
-                "currentVersion": "1.15.1"
-              },
-              "icon": "lucide-book-up",
-              "title": "Release Notes 1.15.1"
+              "title": "writing-style"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -93,8 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 472.5,
-    "collapsed": true
+    "width": 472.5
   },
   "right": {
     "id": "443984180475832a",
@@ -200,8 +186,9 @@
       "bases:Create new base": false
     }
   },
-  "active": "20c71c7845eb523a",
+  "active": "f3423bfee5060347",
   "lastOpenFiles": [
+    "Writing/Entries/October Recommendations.md",
     "Pasted image 20261106144821.png",
     "Pasted image 20261106135639.png",
     "Pasted image 20261106133406.png",
@@ -211,7 +198,6 @@
     "Pasted image 20261105181431.png",
     "Pasted image 20261105181411.png",
     "Pasted image 20261105180450.png",
-    "Writing/Entries/October Recommendations.md",
     "Writing/Study/Phrases.md",
     "Writing/Entries/Done/Today I didn't want to do the work.md",
     "Pasted image 20261031173122.png",
@@ -219,7 +205,6 @@
     "Writing/Entries/Stoner.md",
     "Programming/RaspberryPi/Webpage/Home Lab Monitor - How the Website Shows My Pi Status.md",
     "Writing/Entries/Connecting the Dots.md",
-    "Pasted image 20261028110233.png",
     "Prayer of Serenity.md",
     "USA Analysis.md",
     "Van Gogh's Supporters in Arles, France.md",
