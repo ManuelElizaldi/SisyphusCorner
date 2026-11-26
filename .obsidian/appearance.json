@@ -5,5 +5,6 @@
   "interfaceFontFamily": "Roboto Mono",
   "monospaceFontFamily": "Roboto Mono",
   "textFontFamily": "Roboto Mono",
-  "baseFontSize": 16
+  "baseFontSize": 16,
+  "showRibbon": true
 }

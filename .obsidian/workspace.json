@@ -20,8 +20,21 @@
               "icon": "lucide-file",
               "title": "October Recommendations"
             }
+          },
+          {
+            "id": "20c71c7845eb523a",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.15.1"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.15.1"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -187,7 +200,7 @@
       "bases:Create new base": false
     }
   },
-  "active": "b201728faa193e2f",
+  "active": "20c71c7845eb523a",
   "lastOpenFiles": [
     "Pasted image 20261106144821.png",
     "Pasted image 20261106135639.png",
