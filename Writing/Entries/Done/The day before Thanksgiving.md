@@ -1,10 +1,11 @@
+![[Pasted image 20261201210111.png]]
 I arrived in Laredo one day before Thanksgiving. I still needed to work Wednesday and the lengthy to-do list seemed like a treacherous climb I did not want to take on. I didn’t feel like working. I was in my hometown after all and I wanted to write, play video games or continue reading *The Morning Star* by Karl Ove Knausgaard. 
 
 The weather had started to feel colder, just how I like it. While I was outside I felt my body warmed up by my jacket and my face was exposed to the refreshing cool wind.   
 
 Knowing that I would eat a lot during the upcoming days, there was a guilty feeling pushing me to work out. I had to empty the gas tank before I could gorge on a couple of hearty holiday meals. 
 
-While forcing myself through this wave of laziness, building my morning reports, I thought about working out in the neighborhood park. Using my traveling gym setup which sits on the back of my car, composed of an ab wheel, kettlebells, sandbag and a jump rope.
+While forcing myself through this wave of laziness, building my morning reports, I thought about working out in the neighborhood park with my traveling gym setup which sits on the back of my car, composed of an ab wheel, kettlebells, sandbag and a jump rope.
 
 At first I considered doing my exercise here, at my parents' apartment, but this would mean training in the yard. Most of the complex's buildings face that area. I was not too keen on having that many eyeballs staring at me. I preferred entertaining the birds, critters and trees that were waltzing around the park with my exercises. 
 

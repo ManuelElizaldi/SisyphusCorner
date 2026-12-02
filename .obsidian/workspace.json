@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Writing/Entries/The day before Thanksgiving.md",
+                "file": "Writing/Entries/Done/The day before Thanksgiving.md",
                 "mode": "source",
                 "source": false
               },
@@ -80,8 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 472.5,
-    "collapsed": true
+    "width": 472.5
   },
   "right": {
     "id": "443984180475832a",
@@ -187,9 +186,10 @@
       "bases:Create new base": false
     }
   },
-  "active": "3c330ded6846c8a7",
+  "active": "dbd88b3155220a35",
   "lastOpenFiles": [
-    "Writing/Entries/The day before Thanksgiving.md",
+    "Pasted image 20261201210111.png",
+    "Writing/Entries/Done/The day before Thanksgiving.md",
     "Claude/ABOUT_ME/writing-style.md",
     "Writing/Entries/October Recommendations.md",
     "Pasted image 20261106144821.png",
@@ -226,7 +226,6 @@
     "Programming/Home Lab/Article 1 - Phase 1 & 2.md",
     "Writing/Entries/Done/I am training for my second ultra marathon.md",
     "Writing/Entries/Graveyard",
-    "Writing/Entries/Martyr! - Notes Book Analysis.md",
     "Programming/RaspberryPi/Webpage",
     "Programming/Home Lab/Done",
     "Programming/Garmin",
