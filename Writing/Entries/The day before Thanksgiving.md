@@ -1,4 +1,4 @@
-I arrived in Laredo one day before Thanksgiving. I still needed to work Wednesday and the lengthy to-do list seemed like a treacherous climb I did not want to undergo. I didn’t feel like working, I was in my hometown after all and I wanted to write, play video games or continue reading ‘The Morning Star’ by Karl Ove Knausgaard. 
+I arrived in Laredo one day before Thanksgiving. I still needed to work Wednesday and the lengthy to-do list seemed like a treacherous climb I did not want to take on. I didn’t feel like working. I was in my hometown after all and I wanted to write, play video games or continue reading ‘The Morning Star’ by Karl Ove Knausgaard. 
 
 The weather had started to feel colder, just how I like it. While I was outside I felt my body warmed up by my jacket, while my face was exposed to the refreshing cool wind.   
 
@@ -14,9 +14,9 @@ If I wasn’t celebrating Thanksgiving at my girlfriend's house, I might’ve in
 
 Writing these words I can almost feel the warmth from gathering around with the family, which sort of reminds me of the warmth provided by my jacket, protecting my body from the cold.   
 
-It has been a while since I have written something. A couple of weeks ago I went to Boston and during this trip I observed how the red brick buildings from a couple of yesterdays ago coexisted with the modern, corporate skyscrapers. Resting from the ample walking, I enjoyed a beer where the US revolution was planned. A city of firsts my tour guide called it. History was around me, under me and in front of me.
+It has been a while since I have written something. A couple of weeks ago I went to Boston and during this trip I observed how the red brick buildings from a couple of yesterdays ago coexisted with the modern, corporate skyscrapers. Resting from the ample walking, I enjoyed a beer where they say the American Revolution was planned. A city of firsts my tour guide called it. History was around me, under me and in front of me.
 
-Every new neighborhood I explored, gave me new ideas for my writing. There was an unseen strength pulling me toward the pen and paper. But this was my anniversary trip. Foolishly I trusted myself. I thought that back in Austin, I was going to have three chronicles ready to shoot, but the hammer jammed and I didn’t post anything. 
+Every new neighborhood I explored, gave me new ideas for my writing. There was an unseen strength pulling me toward the pen and paper. But this was my anniversary trip. Foolishly I trusted myself to remember the ideas. I thought that back in Austin, I was going to have three chronicles ready to shoot, but the hammer jammed and I didn’t post anything. 
 
 Anyways, coming back to Laredo has opened up the flow of ideas. Today after waking up and starting my morning routine, which consists of not having a morning routine and just logging in to work from my laptop, the pen screamed at me that she wanted to be held, like a jealous lover, and asked me to write. 
 
@@ -24,7 +24,7 @@ The pen I am using to write this small chronicle was a gift from a friend. He br
 
 After finishing my morning reports and helping a coworker with one of his data pipelines the clock told me it was lunch time. I put on my jacket, grabbed my wallet, keys and my current read: The Morning Star and walked down the road to a breakfast spot called Bolillos. I didn’t order anything with Bolillos but I still considered this a culinary excursion, not having been there before.
 
-While I sat alone in the diner, I tried reading my book, but Karl Ove Knausgaard’s prose is slow, it keeps you in the moment with heavy detailed scenes. Being crowded with chatter from other patrons, waiters like little ants scurrying through the tables hauling heavy trays of food and bolero music flirting with my attention, Karl had no chance. I closed the book and surrendered to my surroundings.  
+While I sat alone in the diner, I tried reading my book, but Karl Ove Knausgaard’s prose is slow, it keeps you in the moment with heavy detailed scenes. Being crowded with chatter from other patrons, waiters like little ants scurrying through the tables hauling heavy trays of food and bolero music flirting with my attention, Karl Ove had no chance. I closed the book and surrendered to my surroundings.  
   
 My attention was wide and my eyes picked up every logistical detail. I could immediately notice who was in charge in this side of the restaurant. A short waiter with a no-nonsense gaze. With her soldier demeanor she tried to catch any inconvenience the patrons might have. What she lacked in height she made up for in attention to detail. 
 
@@ -40,8 +40,8 @@ After they settled in, the kid did not waste any time and immediately pulled out
 
 I turned my attention back to my own table and saw the empty chairs in front of me. I only had my black coffee and my chilaquiles to keep me company. A sudden wave of sadness arrived when I thought about my own grandparents, who had already passed away. I looked back at the kid and my sadness turned into envy. 
 
-‘Niño’ as we used to call my grandfather, my mother's dad, had introduced me to cappuccinos over breakfast. He always carried around a deep excitement to share the stories behind everything that he enjoyed. capuccinos were no different. I can still recall how he paid close attention to me while he explained how Italians started drinking them and the way to prepare them by steaming milk and pouring it over espresso. I was young back then, maybe too young for caffeine, but I still enjoyed his conversation while I sipped on my cup of cappuccino. To this day, this is one of my favorite ways to drink coffee.  
+‘Niño’ as we used to call my grandfather, my mother's dad, had introduced me to cappuccinos over breakfast. He always carried around a deep excitement to share the stories behind everything that he enjoyed. cappuccinos were no different. I can still recall how he paid close attention to me while he explained how Italians started drinking them and the way to prepare them by steaming milk and pouring it over espresso. I was young back then, maybe too young for caffeine, but I still enjoyed his conversation while I sipped on my cup of cappuccino. To this day, this is one of my favorite ways to drink coffee.  
   
-I patiently finished my breakfast. Took one last glance at the table with the young kid and his grandfather. Looking at the kid hypnotized by his phone, I felt compelled to say something, but instead I just left time to teach him the lesson. 
+I patiently finished my breakfast. Took one last glance at the table with the young kid and his grandfather. Looking at the kid hypnotized by his phone, I felt compelled to say something, but instead I left it to time to teach him the lesson. 
 
-I paid for my chilaquiles and my coffee and walked back to the apartment. Watching the cars go by, same as the clouds carried by the wind I entertained thoughts about past holidays with my grandfather. Again, as if I hadn't known already, I realized that those days are long gone.
+I paid for my chilaquiles and my coffee and walked back to the apartment. I Watched the cars go by and the clouds carried away by the wind. Again, as if I hadn't known already, I realized that I won't be able to share cappuccinos with Niño over stories anymore. 
