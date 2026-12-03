@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Writing/Entries/Done/The day before Thanksgiving.md",
+                "file": "Writing/Entries/I Think I Found My Writing Flow, For Now.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "The day before Thanksgiving"
+              "title": "I Think I Found My Writing Flow, For Now"
             }
           }
         ]
@@ -186,10 +186,11 @@
       "bases:Create new base": false
     }
   },
-  "active": "dbd88b3155220a35",
+  "active": "3c330ded6846c8a7",
   "lastOpenFiles": [
-    "Pasted image 20261201210111.png",
     "Writing/Entries/Done/The day before Thanksgiving.md",
+    "Writing/Entries/I Think I Found My Writing Flow, For Now.md",
+    "Pasted image 20261201210111.png",
     "Claude/ABOUT_ME/writing-style.md",
     "Writing/Entries/October Recommendations.md",
     "Pasted image 20261106144821.png",
@@ -203,7 +204,6 @@
     "Pasted image 20261105180450.png",
     "Writing/Study/Phrases.md",
     "Writing/Entries/Done/Today I didn't want to do the work.md",
-    "Pasted image 20261031173122.png",
     "Writing/Entries/Sending letters.md",
     "Writing/Entries/Stoner.md",
     "Programming/RaspberryPi/Webpage/Home Lab Monitor - How the Website Shows My Pi Status.md",
