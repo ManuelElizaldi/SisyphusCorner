@@ -24,4 +24,8 @@ Everything I consume is in English but it is still filtered through the subconsc
 Then the years went by, my journal kept getting filled with English entires and I started to write coding blogs. For this, my mother gave me a book called The Artist's Way by Julia Cameron. Greats like Martin Scorcese have used this book on their creative endeavors. 
 - *Martin was married to Julia, should I mention this?*
 
-Perhaps the most important technique this books teaches you is the Morning Pages, which consist of pure conscious puking onto the page until you complete 3 pages. It doesn't need any structure, 
+Perhaps the most important technique this books teaches you is the Morning Pages, which consist of pure conscious puking onto the page until you complete 3 pages. It doesn't need any structure, rythm of needs to have any purpose. The only thing you want is to print your thoughts on page. At this point, I already had been journaling in English for maybe 1 or 2 years, so by force of habit/naturally I did my morning pages in English. 
+
+Living on this side of the Rio Bravo, I kept using English - so naturally my morning pages were done in English. 
+
+Day by day I followed the morning pages ritual, but it always felt like there was a stone in my shoe, the words came but the they were not flowing. At the end I always had this sensation of having one more rep. Like if I could run one more kilometer. 
