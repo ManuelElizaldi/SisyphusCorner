@@ -1,6 +1,6 @@
-There's been a lot of talk about AI writing on Substack and I've read some articles where other writes describe their process. I wanted to join the scuffle, so here's my article describing my most recent writing process. 
+There's been a lot of talk about AI writing on Substack and other writing platforms. I've read some of the articles where other writes share their creative process and feeling inspired by their words I wanted to join the scuffle. So here's my article describing my most recent writing process. 
 
-This year I started taking Substack  
+This year I started putting more dedication into my online publications. 
 
 I think I found my writing flow, I've been slowly adopting this method more and more throughout my projects. I believe like any other technique, the more I use it, the more I can get out of it. I have witness this when I first started training with kettlebells. 
 
