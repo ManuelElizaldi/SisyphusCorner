@@ -28,4 +28,16 @@ Perhaps the most important technique this books teaches you is the Morning Pages
 
 Living on this side of the Rio Bravo, I kept using English - so naturally my morning pages were done in English. 
 
-Day by day I followed the morning pages ritual, but it always felt like there was a stone in my shoe, the words came but the they were not flowing. At the end I always had this sensation of having one more rep. Like if I could run one more kilometer. 
+Day by day I followed the morning pages ritual, but it always felt like there was a stone in my shoe, the words came but the they were not flowing. At the end I always had this sensation of having one more rep. Like if I could run one more kilometer. But instead of doing it, language didn't allow it. 
+
+It is hard to articulate what I was feeling, but sometimes I was not able to find the words to unlock the vivid descriptions of my emotions to write them down on paper. 
+
+One day, after reading Pedro Paramo by Juan Rulfo in my mother tongue, I decided to journal about the book. Since I read it in Spanish, the journaling was done in Spanish. I immediately felt the difference. The words came to me on their own. I didn't have to call them for them to come. I didn't have to think too much about it either. Back to the exercises, it felt like when you finally understand the technique and doing the work still has some resistance but you feel things moving. 
+
+It was easier for me to describe was I was feeling, observing and thinking. Now when I have an idea, I can develop them into articles. 
+
+But I do have to notice one downside to this technique, which I believe might fix itself. And this might not even be bad on itself but turned into something bad by my insecurities/external peressures/thinking I need to rush the creative process. 
+
+Since I write the ideas, general structure and tone for the article in Spanish and then I polish and edit it in english, I am essentially writing 
+
+The use of writing mentors ? 
