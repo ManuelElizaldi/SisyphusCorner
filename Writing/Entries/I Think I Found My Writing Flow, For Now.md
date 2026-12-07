@@ -8,6 +8,15 @@ When I first started doing them, back in my MMA gym in Nuevo Laredo, I remember 
 
 It is interesting how I have seen so many similarities between the creative process and my workouts. 
 
-I have been writing since college. Back then I used writing as a way to study, sort of a way to explain myself any topic for my classes. Then I started writing journal entries after my philosophy class. A detachment from my own life was achived through the pen and paper and like a philosopher I was able to analyze what I Was doing. I am not entirely sure if it helped my decision making, I was a college student at the end of the day, but 
+I have been writing since college. Back then I used writing as a way to study, sort of a way to explain myself any topic for my classes. Then I started writing journal entries after my philosophy class. A detachment from my own life was achived through the pen and paper and like a philosopher I was able to analyze what I Was doing. I am not entirely sure if it helped my decision making, I was a college student at the end of the day, but I am here nonetheless.
 
 Back then the writing was kept in private, only for my own amusment, but the *monster was outside of the box*. And I had started to love writing. 
+
+Back in those days, most of my writing was done in Spanish, since I lived in Mexico. After graduation there was an opportunity to move to the United States, although I had lived in the Mexico - United States boarder all my life and was exposed to English through friends, family, online video games and other media, I had never used English in a day to day basis. 
+
+Feeling insecure about my English abilities I leaned on the pen and paper. From that point on, every journal entry was done in English. If I saw a Youtube video that I liked, I would write the notes in English. I practiced so much that I even started to dream in English. 
+
+
+
+
+Everything I consume is in English but it is still filtered through the subconscious Spanish machine. 
