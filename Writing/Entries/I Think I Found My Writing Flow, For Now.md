@@ -14,9 +14,14 @@ Back then the writing was kept in private, only for my own amusment, but the *mo
 
 Back in those days, most of my writing was done in Spanish, since I lived in Mexico. After graduation there was an opportunity to move to the United States, although I had lived in the Mexico - United States boarder all my life and was exposed to English through friends, family, online video games and other media, I had never used English in a day to day basis. 
 
-Feeling insecure about my English abilities I leaned on the pen and paper. From that point on, every journal entry was done in English. If I saw a Youtube video that I liked, I would write the notes in English. I practiced so much that I even started to dream in English. 
+24 years using the Spanish language every day 
 
-
-
+Feeling insecure about my English abilities I leaned on the pen and paper. From that point on, every journal entry was done in English. If I saw a Youtube video that I liked, I would write the notes in English. I practiced so much that I even started to dream in English, something that had never happened to me.
 
 Everything I consume is in English but it is still filtered through the subconscious Spanish machine. 
+
+
+Then the years went by, my journal kept getting filled with English entires and I started to write coding blogs. For this, my mother gave me a book called The Artist's Way by Julia Cameron. Greats like Martin Scorcese have used this book on their creative endeavors. 
+- *Martin was married to Julia, should I mention this?*
+
+Perhaps the most important technique this books teaches you is the Morning Pages, which consist of pure conscious puking onto the page until you complete 3 pages. It doesn't need any structure, 
