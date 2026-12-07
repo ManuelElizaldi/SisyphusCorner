@@ -1,3 +1,7 @@
+There's been a lot of talk about AI writing on Substack and I've read some articles where other writes describe their process. I wanted to join the scuffle, so here's my article describing my most recent writing process. 
+
+This year I started taking Substack  
+
 I think I found my writing flow, I've been slowly adopting this method more and more throughout my projects. I believe like any other technique, the more I use it, the more I can get out of it. I have witness this when I first started training with kettlebells. 
 
 The kettlebell swing is such a different exercise compared to anything else and was complicated to perform. Little by little each part of your body, from your feet all the way to your upper back start to get used to this explosive training. 
@@ -38,6 +42,14 @@ It was easier for me to describe was I was feeling, observing and thinking. Now 
 
 But I do have to notice one downside to this technique, which I believe might fix itself. And this might not even be bad on itself but turned into something bad by my insecurities/external peressures/thinking I need to rush the creative process. 
 
-Since I write the ideas, general structure and tone for the article in Spanish and then I polish and edit it in english, I am essentially writing 
+Since I write the ideas, general structure and tone for the article in Spanish and then I polish and edit it in english, I am essentially writing the same article twice. Here's the important part of studying the greats. 
+
+> [!John Steinbeck quote]
+> "Write freely and as rapidly as possible and throw the whole thing on paper. Never correct or rewrite until the hole thing's down. Rewrite in process is usually found to be an excuse for not going on."
+> 
+
+I enjoyed MMA in highschool, then in college I didn't have the money or time to commute to a gym so I joined the school's rugby team. Then the studies and internships took away more time and energy, I could not keep playing that sport. So I started weighlifting. When I graduated, covid hit and I could not go to a gym so I built my own with kettlebells. Running also entered into the equation. 
+
+The flow is continually adapting your craft to the demands of life so that you can keep doing what you like. 
 
 The use of writing mentors ? 
