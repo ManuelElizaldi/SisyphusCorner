@@ -67,7 +67,7 @@ Picking up the cold steel kettlebell has the same weight as picking up the pen t
 
 Armed with excitement from this new discovery, I decided to write first in Spanish and then translate into English.
 
-The first time I tried this new technique for online publications was when I wrote my chronicle [Chilaquiles and Kafka on the Shore](https://manuelizaldi.substack.com/p/chilaquiles-and-kafka-on-the-shore). Reading Murakami’s _Kafka on the Shore_ had left me with a keen perception of the magic around me. It was like Spider-Man discovering his spidey senses. It was an early Saturday and I didn’t have anything lined up, so the day offered itself to me.
+The first time I tried this new technique for online publications was when I wrote my chronicle [Chilaquiles and Kafka on the Shore](https://manuel-elizaldi.com/chilaquiles-and-kafka-on-the-shore/). Reading Murakami’s _Kafka on the Shore_ had left me with a keen perception of the magic around me. It was like Spider-Man discovering his spidey senses. It was an early Saturday and I didn’t have anything lined up, so the day offered itself to me.
 
 I went about it, letting each impulse of the body guide my decisions. First I caffeinated myself, making an americano in my espresso machine. Then I took a cold shower; the water pierced my nervous system and ensured I was awake, in case the caffeine didn’t do its job. The faded black Wranglers and my tie-dye UFO t-shirt that I was wearing reminded me of how Murakami describes cars, music and fashion in his books.
 
